@@ -1,6 +1,7 @@
 This page lists all the features that are being developed, as well as the features that will be developed at some point in the future.
 
 ##Some point in the future
+* **Improve errors message;**
 * **Reference another record;**
 * **Cascade insert;** 
     - *Needs more consideration.*
