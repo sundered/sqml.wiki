@@ -9,3 +9,5 @@ This page lists all the features that are being developed, as well as the featur
 * **Self reference;**
 * **Templates;**
     - Allows the user to define common fields and expanding the remaining fields with more specific data. Much like [Alice](https://github.com/nelmio/alice) does.
+* **Support to Database Specific SQL**
+    - This will allow SQML output to be wrapped in a transaction.
