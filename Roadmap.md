@@ -2,6 +2,8 @@ This page lists all the features that are being developed, as well as the featur
 
 ##Some point in the future
 * **Improve errors message;**
+* **Add support to missing data types;**
+    - Boolean.
 * **Reference another record;**
 * **Cascade insert;** 
     - *Needs more consideration.*
