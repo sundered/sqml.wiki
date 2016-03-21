@@ -19,4 +19,5 @@ Features table
     - Allows the user to define common fields and expanding the remaining fields with more specific data. Much like [Alice](https://github.com/nelmio/alice) does.
 * **Support to Database Specific SQL**
     - This will allow SQML output to be wrapped in a transaction.
+* **Execute the generated SQL directly into a database**
 * **Write Unit Tests**
