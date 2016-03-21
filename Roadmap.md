@@ -4,15 +4,14 @@ This page lists all the features that are being developed, as well as the featur
 
 Features table
 
-| Status  | Feature                 | Description |
-|---------|-------------------------|-------------|
-|  Done   |Improve errors message   |             |
-| Pending |Reference another record |
+| Status  | Feature                 |
+|---------|-------------------------|
+|  Done   |Improve errors message   |
+|  Done   |Reference another record |
 
 ##Some point in the future
 * **Add support to missing data types;**
     - Boolean.
-* **Reference another record;**
 * **Cascade insert;** 
     - *Needs more consideration.*
 * **Self reference;**
